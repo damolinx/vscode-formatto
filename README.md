@@ -1,6 +1,6 @@
 # Formatto
 
-Formatto is a flexible Ruby formatter for VS Code supporting [rubyfmt](https://github.com/fables-tales/rubyfmt), [rufo](https://github.com/ruby-formatter/rufo), and [standardrb](https://github.com/standardrb/standard). It is **multi‑root** aware, allowing each workspace folder to configure its own formatter. Formatto also supports formatting Ruby notebook cells.
+Formatto is a flexible Ruby formatter for VS Code supporting [rubyfmt](https://forge.external.talenet.org/fable/rubyfmt), [rufo](https://github.com/ruby-formatter/rufo), and [standardrb](https://github.com/standardrb/standard). It is **multi‑root** aware, allowing each workspace folder to configure its own formatter. Formatto also supports formatting Ruby notebook cells.
 
 The extension implements VS Code's built‑in [**Format Document**](#format-document) command for Ruby files, allowing `editor.formatOnSave` to work with supported Ruby file types. Ruby formatters do not support range formatting, so Formatto uses a heuristic to enable the [**Format Selection**](#format-selection) command. While useful, it has edge cases and is therefore disabled by default to avoid confusion. It can be enabled with a simple [configuration](#configuration) change.
 
@@ -23,7 +23,7 @@ The custom [**Format Pending Changes**](#format-pending-changes) command lets yo
 ## Getting Started
 
 1. Make sure your preferred formatter is installed on your system.  
-   - Installation guides: [rubyfmt](https://github.com/fables-tales/rubyfmt?tab=readme-ov-file#installation), [rufo](https://github.com/ruby-formatter/rufo?tab=readme-ov-file#installation), [standardrb](https://github.com/standardrb/standard#install)
+   - Installation guides: [rubyfmt](https://forge.external.talenet.org/fable/rubyfmt?tab=readme-ov-file#installation), [rufo](https://github.com/ruby-formatter/rufo?tab=readme-ov-file#installation), [standardrb](https://github.com/standardrb/standard#install)
 
 2. [Configure](#configuration) your preferred formatter with the `formatto.formatter` setting (`rubyfmt` is the **default**).
 
