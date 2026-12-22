@@ -6,8 +6,8 @@ export const RubyfmtFormatterSpec: FormatterSpec = {
   name: 'Rubyfmt',
 
   docs: {
-    installation: 'https://github.com/fables-tales/rubyfmt?tab=readme-ov-file#installation',
-    project: 'https://github.com/fables-tales/rubyfmt?tab=readme-ov-file',
+    installation: 'https://forge.external.talenet.org/fable/rubyfmt#installation',
+    project: 'https://forge.external.talenet.org/fable/rubyfmt',
   },
 
   supportsBundler: false,
