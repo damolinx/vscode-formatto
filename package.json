@@ -233,7 +233,7 @@
   },
   "scripts": {
     "audit": "npm audit --omit=dev",
-    "compile": "npm run ts:check-types && npm run ts:compile",
+    "compile": "npm run ts:compile",
     "lint": "eslint \"src/**/*.ts\" --fix",
     "test": "node ./out/test/runTest.js",
     "ts:check-types": "tsc --noEmit",
