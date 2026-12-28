@@ -232,6 +232,7 @@
     ]
   },
   "scripts": {
+    "audit": "npm audit --omit=dev",
     "compile": "npm run ts:check-types && npm run ts:compile",
     "lint": "eslint \"src/**/*.ts\" --fix",
     "test": "node ./out/test/runTest.js",
@@ -239,7 +240,7 @@
     "ts:compile": "tsc -p ./",
     "ts:watch": "tsc -w -p ./",
     "vsce-package": "vsce package",
-    "vscode:prepublish": "npm run ts:check-types && node esbuild.mjs --production",
+    "vscode:prepublish": "npm run audit && npm run ts:check-types && node esbuild.mjs --production",
     "watch": "npm run ts:watch"
   },
   "devDependencies": {
